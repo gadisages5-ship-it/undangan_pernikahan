@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan Zakaria & Gadis Ages Tiara</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Playfair Display', serif;
+background:linear-gradient(180deg,#0f2027,#203a43,#2c5364);
+text-align:center;
+color:white;
+}
+
+/* COVER */
+
+#cover{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364,#1a3c6e);
+background-size:400% 400%;
+animation:gradientMove 12s ease infinite;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:10;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+#cover h1{
+font-size:42px;
+margin:10px 0;
+}
+
+#cover button{
+margin-top:30px;
+padding:15px 40px;
+border:none;
+border-radius:40px;
+background:rgba(255,255,255,0.15);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+/* SECTION */
+
+section{
+padding:70px 25px;
+}
+
+/* MEMPELAI */
+
+.mempelai{
+border:1px solid rgba(255,255,255,0.3);
+margin:30px;
+border-radius:15px;
+background:rgba(255,255,255,0.05);
+padding:50px 20px;
+}
+
+.mempelai img{
+width:150px;
+border-radius:15px;
+margin-top:10px;
+}
+
+/* CARD */
+
+.card{
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.2);
+border-radius:15px;
+padding:25px;
+margin:25px;
+}
+
+/* BUTTON */
+
+.maps{
+background:white;
+color:#1a3c6e;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+
+/* COUNTDOWN */
+
+#timer{
+font-size:30px;
+margin-top:20px;
+font-weight:bold;
+}
+
+/* GALERI */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+padding:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:12px;
+}
+
+/* RSVP MODERN */
+
+.rsvp{
+max-width:500px;
+margin:auto;
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.2);
+padding:35px;
+border-radius:20px;
+backdrop-filter:blur(15px);
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.rsvp input,
+.rsvp textarea{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:10px;
+border:none;
+outline:none;
+}
+
+.rsvp textarea{
+height:90px;
+}
+
+.status{
+display:flex;
+gap:10px;
+margin:15px 0;
+}
+
+.status button{
+flex:1;
+padding:12px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+background:rgba(255,255,255,0.15);
+color:white;
+transition:0.3s;
+}
+
+.status button:hover{
+background:white;
+color:#1a3c6e;
+}
+
+.status button.active{
+background:white;
+color:#1a3c6e;
+}
+
+.kirim{
+margin-top:10px;
+width:100%;
+background:white;
+color:#1a3c6e;
+border:none;
+padding:12px;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+}
+
+#hasil{
+margin-top:15px;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+padding:40px;
+background:rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- COVER -->
+
+<div id="cover">
+<h3>The Wedding Of</h3>
+<h1>Zakaria & Gadis Ages Tiara</h1>
+<p>28 Oktober 2026</p>
+<button onclick="buka()">Buka Undangan</button>
+</div>
+
+<div id="main" style="display:none">
+
+<section>
+
+<h2>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</h2>
+
+<p>Assalamualaikum Warahmatullahi Wabarakatuh</p>
+
+<p>
+Dengan memohon rahmat dan ridho Allah SWT kami bermaksud menyelenggarakan
+pernikahan putra putri kami.
+</p>
+
+<p><b>QS. Ar-Rum : 21</b></p>
+
+</section>
+
+<!-- MEMPELAI -->
+
+<section class="mempelai">
+
+<h2>Sang Mempelai</h2>
+
+<img src="https://picsum.photos/200?1">
+<h3>Zakaria</h3>
+<p>Putra dari Bpk Aria & Ibu Anisah</p>
+
+<h2>&</h2>
+
+<img src="https://picsum.photos/200?2">
+<h3>Gadis Ages Tiara</h3>
+<p>Putri dari Bpk Kasbullah & Ibu Sumiati</p>
+
+</section>
+
+<!-- COUNTDOWN -->
+
+<section>
+
+<h2>Menuju Hari Bahagia</h2>
+<div id="timer"></div>
+
+</section>
+
+<!-- ACARA -->
+
+<section>
+
+<div class="card">
+
+<h3>Akad Nikah</h3>
+
+<p>Sabtu, 28 Oktober 2026</p>
+<p>09:00 WIB</p>
+<p>Kediaman Mempelai Wanita</p>
+
+<a href="https://maps.google.com" target="_blank">
+<button class="maps">Lihat Google Maps</button>
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>Resepsi Pernikahan</h3>
+
+<p>Sabtu, 28 Oktober 2026</p>
+<p>08:00 WIB - Selesai</p>
+
+</div>
+
+</section>
+
+<!-- GALERI -->
+
+<section>
+
+<h2>Galeri Prewedding</h2>
+
+<div class="gallery">
+<img src="https://picsum.photos/300?1">
+<img src="https://picsum.photos/300?2">
+<img src="https://picsum.photos/300?3">
+<img src="https://picsum.photos/300?4">
+</div>
+
+</section>
+
+<!-- RSVP -->
+
+<section>
+
+<div class="rsvp">
+
+<h2>Konfirmasi Kehadiran</h2>
+
+<input type="text" id="nama" placeholder="Nama Anda">
+
+<div class="status">
+<button onclick="pilihStatus('Hadir',this)">✔ Hadir</button>
+<button onclick="pilihStatus('Tidak Hadir',this)">✖ Tidak Hadir</button>
+</div>
+
+<input type="number" id="jumlah" placeholder="Jumlah Tamu">
+
+<textarea id="ucapan" placeholder="Ucapan & Doa"></textarea>
+
+<button class="kirim" onclick="kirimRSVP()">Kirim Konfirmasi</button>
+
+<p id="hasil"></p>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+Merupakan suatu kehormatan dan kebahagiaan bagi kami
+apabila Bapak/Ibu/Saudara/i berkenan hadir
+dan memberikan doa restu kepada kami.
+</p>
+
+<h3>Terima Kasih</h3>
+
+<p>Wassalamualaikum Warahmatullahi Wabarakatuh</p>
+
+<h3>Zakaria & Gadis Ages Tiara</h3>
+
+</footer>
+
+</div>
+
+<script>
+
+function buka(){
+document.getElementById("cover").style.display="none";
+document.getElementById("main").style.display="block";
+}
+
+/* COUNTDOWN */
+
+var target = new Date("Oct 28, 2026 09:00:00").getTime();
+
+setInterval(function(){
+
+var now = new Date().getTime();
+var distance = target - now;
+
+var d = Math.floor(distance/(1000*60*60*24));
+var h = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+var m = Math.floor((distance%(1000*60*60))/(1000*60));
+var s = Math.floor((distance%(1000*60))/1000);
+
+document.getElementById("timer").innerHTML =
+d+" Hari "+h+" Jam "+m+" Menit "+s+" Detik";
+
+},1000);
+
+/* RSVP */
+
+var statusHadir="";
+
+function pilihStatus(status,btn){
+
+statusHadir=status;
+
+var tombol=document.querySelectorAll(".status button");
+tombol.forEach(b=>b.classList.remove("active"));
+
+btn.classList.add("active");
+
+}
+
+function kirimRSVP(){
+
+var nama=document.getElementById("nama").value;
+
+if(nama=="" || statusHadir==""){
+alert("Silakan isi nama dan pilih kehadiran");
+return;
+}
+
+document.getElementById("hasil").innerHTML=
+"Terima kasih <b>"+nama+"</b> telah mengkonfirmasi kehadiran: "+statusHadir;
+
+}
+
+</script>
+
+</body>
+</html>
